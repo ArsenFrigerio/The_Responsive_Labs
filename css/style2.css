@@ -12,3 +12,13 @@ h3{
 font-size: 2.441rem;
 font-size: clamp(2.441rem, 1.891343434343434rem + 1.446464646464647vw, 3.157rem);
 }
+
+h4{
+font-size: 1.953rem;
+font-size: clamp(1.953rem, 1.5568787878787882rem + 1.042424242424242vw, 2.469rem);
+}
+
+h5{
+font-size: 1.563rem;
+font-size: clamp(1.563rem, 1.3987171717171716rem + 0.4323232323232323vw, 1.777rem);
+}

@@ -1,8 +1,6 @@
 nav {
     display: flex;
-    justify-content: space-around;
     background-color: grey;
-    margin-right: 50rem;
 }
 
 .nav-desktop {
@@ -13,14 +11,20 @@ nav {
     display: flex;
     list-style: none;
     flex-direction: row;
-    gap: 16rem;
+    gap: 50px;
+}
+
+.nav-mobile {
+    display: block;
+    flex-direction: column;
 }
 
 .nav-mobile ul{
     display: flex;
     list-style: none;
     flex-direction: column;
-    gap: 16rem;
+    justify-content: center;
+    gap: 16px;
 }
 
 @media(min-width:40rem) {
@@ -30,10 +34,10 @@ nav {
 }
 
 @media(max-width:40rem) {
-    .nav.desktop {
+    .nav.desktop ul, .nav-desktop{
         display: none;
     }
     .nav-mobile {
-        transform: translateX(0);
+        transform: translateX(5rem);
     }
 }

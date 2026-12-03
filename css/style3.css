@@ -2,8 +2,16 @@ nav {
     display: flex;
     justify-content: space-around;
     background-color: grey;
+    margin-right: 50rem;
 }
 
 .nav-desktop {
     display: block;
+}
+
+.nav-desktop ul {
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap: 16rem;
 }

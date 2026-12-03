@@ -17,6 +17,8 @@ nav {
 .nav-mobile {
     display: block;
     flex-direction: column;
+    transform: translateX(-150%);
+    transition: transform .5s ease;
 }
 
 .nav-mobile ul{
@@ -38,6 +40,6 @@ nav {
         display: none;
     }
     .nav-mobile {
-        transform: translateX(5rem);
+        transform: translateX(0);
     }
 }

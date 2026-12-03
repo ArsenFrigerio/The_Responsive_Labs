@@ -15,3 +15,16 @@ nav {
     flex-direction: row;
     gap: 16rem;
 }
+
+.nav-mobile ul{
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    gap: 16rem;
+}
+
+@media(max-width:40rem) {
+    .nav.desktop {
+        display: none;
+    }
+}

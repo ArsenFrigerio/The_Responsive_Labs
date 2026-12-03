@@ -59,9 +59,10 @@ nav {
     }
     .nav-icon-hamburger {
         display: block;
-
-
 }
+       .nav-icon-close {
+        display: none;
+       }
 }
 
 .check {

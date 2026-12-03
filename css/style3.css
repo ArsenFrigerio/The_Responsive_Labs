@@ -48,3 +48,8 @@ nav {
         transform: translateX(0);
     }
 }
+
+.check {
+    position: absolute;
+    left: -500px;
+}

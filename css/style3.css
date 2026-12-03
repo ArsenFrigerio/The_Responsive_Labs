@@ -23,8 +23,17 @@ nav {
     gap: 16rem;
 }
 
+@media(min-width:40rem) {
+    .nav-mobile {
+        display: none;
+    }
+}
+
 @media(max-width:40rem) {
     .nav.desktop {
         display: none;
+    }
+    .nav-mobile {
+        transform: translateX(0);
     }
 }

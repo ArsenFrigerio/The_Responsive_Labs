@@ -38,6 +38,13 @@ nav {
     .nav-mobile {
         display: none;
     }
+    .hamburger {
+        display: none;
+    }
+
+    .cross {
+        display: none;
+    }
 }
 
 @media(max-width:40rem) {
@@ -45,8 +52,16 @@ nav {
         display: none;
     }
     .nav-mobile {
-        transform: translateX(0);
+        transform: translateX(-150%);
     }
+    .hamburger {
+        display: block;
+    }
+    .nav-icon-hamburger {
+        display: block;
+
+
+}
 }
 
 .check {

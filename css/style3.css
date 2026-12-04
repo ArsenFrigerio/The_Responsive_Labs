@@ -69,3 +69,21 @@ nav {
     position: absolute;
     left: -500px;
 }
+
+	@media (max-width: 40rem) {
+    .nav-desktop {
+        display: none;
+    }
+    .nav-mobile {
+          transform: translateX(-150%);
+    }
+    .hamburger {
+        display: block;
+    }
+    .nav-icon-hamburger {
+        display: block;
+    }
+       .nav-icon-close {
+        display: none;
+    }
+    }

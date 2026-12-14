@@ -79,3 +79,34 @@ section{
         height: 50%;
     }
 }
+
+.pic{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+img{
+    width: 100%;
+}
+
+@media(max-width: 768px) {
+    .center{
+        flex-direction: column;
+        height: 100%;
+    }
+    main{flex-direction: column;
+    }
+    nav{
+        flex-direction: row;
+        width: 100%;
+    }
+    img{
+        height: 100%;
+    }
+
+    .pic{width: 80%;
+    }
+}
